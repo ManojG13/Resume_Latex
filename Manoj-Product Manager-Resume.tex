@@ -1,0 +1,153 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+\geometry{top=0.5in, bottom=0.5in, left=0.6in, right=0.6in}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\footskip}{4.08003pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small\textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Manoj Gogu} \\ \vspace{4pt}
+    \small (571) 604-2859 $|$
+    \href{mailto:manoj.gogu@hotmail.com}{\underline{manoj.gogu@hotmail.com}} $|$
+    \href{https://linkedin.com/in/manojgogu}{\underline{linkedin.com/in/manojgogu}}
+\end{center}
+
+\section{Summary}
+  \small {High agency professional with experience in product \& engineering functions to design, architect \& build scalable software solutions optimized for performance, experience \& growth.}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University at Buffalo, SUNY}{Buffalo, NY}
+      {MS in Management \& Information Systems}{Jul 2025 -- May 2026}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product Intern}{Sep 2025 -- Present}
+      {University at Buffalo}{Buffalo, NY}
+      \resumeItemListStart
+        \resumeItem{\textbf{Led end-to-end product development} for a cross-platform mHealth application, achieving an elite \textbf{81.7 System Usability Scale (SUS) score} and 100\% repetition recognition accuracy through iterative user-centric design}
+        \resumeItem{\textbf{Architected the commercialization strategy and tiered pricing model} (\$4.99/month) for a \textbf{7M-user addressable market}, projected to maintain a \textbf{50--60\% gross margin}}
+        \resumeItem{Engineered a cross-platform frontend for 7M+ stroke survivors, achieving a SUS score of 81.7 by implementing high-contrast, gesture-optimized navigation for older adults}
+        \resumeItem{Developed real-time feedback loops using smartphone sensors and frontend logic to achieve 100\% repetition accuracy, delivering instant visual/auditory cues that increased patient autonomy}
+        \resumeItem{Architected accessible UI components, including customizable font scaling and SVG progress charts, contributing to a statistically significant clinical improvement ($P = .003$) in patient recovery}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer}{Jun 2023 -- Aug 2024}
+      {DBS Technology Services}{Hyderabad, India}
+      \resumeItemListStart
+        \resumeItem{Modernized legacy platforms by consolidating three fragmented codebases into a unified React Micro Frontends (MFE) architecture; reduced maintenance costs by 30\% and monthly bug reports by 20\% while ensuring cross-platform compatibility for web and native mobile apps}
+        \resumeItem{Architected high-concurrency onboarding flows for 500K+ migrating Citi-to-DBS customers, utilizing optimized transaction logic to cut completion time by 30\% and increase recurring payment adoption by 22\%}
+        \resumeItem{Optimized frontend performance by re-engineering build pipelines with Webpack, reducing application load times from 6.2s to 4.3s (30\% faster) and increasing customer satisfaction scores by 15\% across 1M+ users}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, Java, JavaScript, TypeScript, C++, SQL} \\
+     \textbf{Frontend \& Backend}{: HTML, CSS, React, Node.js, FastAPI, Spring Boot, MVC, JSON, XML, Testing (Unit, Integration, Regression)} \\
+     \textbf{Databases}{: PostgreSQL, MySQL, MongoDB, Firebase, Elasticsearch, Redis, NoSQL} \\
+     \textbf{Cloud \& DevOps}{: Linux, Shell Scripting, Docker, Kubernetes, AWS, GCP, Azure} \\
+     \textbf{Developer Tools}{: Git, VSCode, GitHub, JIRA, Azure DevOps} \\
+     \textbf{Software Development}{: Agile, Scrum, SDLC, System Design, Design Patterns, Microservices, Infrastructure as Code, Product Development}
+    }}
+ \end{itemize}
+
+\section{Leadership Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead}{}{Google Developer Groups on Campus}{}
+      \resumeItemListStart
+        \resumeItem{Led a 150+ member developer community with Google resources, delivering hands-on GCP workshops to 80+ students and organizing bi-monthly bootcamps to strengthen cloud and web development skills}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Ambassador}{}{Women Techmakers}{}
+      \resumeItemListStart
+        \resumeItem{Empowered 100+ professionals across APAC and NA regions through hybrid bootcamps and meetups, including a flagship GCP event at Google Hyderabad with 120+ attendees and live VM training}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading{\textbf{Ride You} $|$ \emph{Mobile App}}{}
+        \resumeItemListStart
+          \resumeItem{Engineered a dual ridesharing mobile app using React Native, GraphQL, and AWS services, achieving 99.5\% uptime}
+        \resumeItemListEnd
+
+      \resumeProjectHeading{\textbf{Digi Mart} $|$ \emph{Web App}}{}
+        \resumeItemListStart
+          \resumeItem{Designed and deployed on AWS an invite-only ecommerce website utilizing Java MVC, HTML5, CSS3, JavaScript, and third-party APIs for enhanced functionality and user experience}
+        \resumeItemListEnd
+
+      \resumeProjectHeading{\textbf{Smart Personal Finance Assistant}}{}
+        \resumeItemListStart
+          \resumeItem{Developed a personal finance assistant using Python and React.js to help users manage expenses and savings through predictive analytics, resulting in a 25\% increase in savings over 6 months}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+\end{document}
