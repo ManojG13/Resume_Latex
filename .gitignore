@@ -1,3 +1,4 @@
+# LaTeX build artifacts
 *.aux
 *.fdb_latexmk
 *.fls
@@ -7,3 +8,16 @@
 *.toc
 *.bbl
 *.blg
+*.dvi
+*.ps
+*.nav
+*.snm
+*.vrb
+*.lof
+*.lot
+*.idx
+*.ind
+*.ilg
+*.bcf
+*.run.xml
+*.xdv
