@@ -1,4 +1,4 @@
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -13,7 +13,7 @@
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
 
-\geometry{top=0.5in, bottom=0.5in, left=0.6in, right=0.6in}
+\geometry{top=0.4in, bottom=0.4in, left=0.5in, right=0.5in}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -35,7 +35,7 @@
 
 % ---------- HEADER ----------
 \begin{center}
-  {\Huge \scshape Manoj Gogu} \\ \vspace{4pt}
+  {\Huge \scshape Manoj Gogu} \\ \vspace{1pt}
   {\small \bfseries
     (571) 604-2859 $|$
     \href{mailto:manoj.gogu@hotmail.com}{manoj.gogu@hotmail.com} $|$
@@ -47,7 +47,7 @@
 % ---------- SUMMARY ----------
 \section{Summary}
 Software Engineer with hands-on experience building scalable full-stack applications and AI-powered tools
-using Java, Python, and cloud technologies. Track record of delivering end-to-end systems with measurable
+using Java, React.js, and Azure. Track record of delivering end-to-end systems with measurable
 impact on performance, reliability, and user experience.
 
 % ---------- EDUCATION ----------
@@ -57,47 +57,40 @@ impact on performance, reliability, and user experience.
 % ---------- EXPERIENCE ----------
 \section{Experience}
 
-\textbf{Product Analyst}, Center for Marketing Analysis, Buffalo, NY \hfill \textbf{Jan 2026 -- Present}
+\textbf{Software Engineer}, University at Buffalo, Buffalo, NY \hfill \textbf{Aug 2025 -- Present}
 \begin{itemize}[leftmargin=0.2in, itemsep=-2pt, topsep=2pt]
-  \item Conducted 9 customer interviews in Q1 to analyze users' unmet needs and surfaced insights that identified a new business opportunity.
-  \item Developed a diagnostic framework for 15+ businesses to assess AI performance, redefined strategy, and optimized workflows across customer touchpoints, delivering 2x faster checkouts.
-  \item Built and deployed a React and Node.js web application on Azure in 2 weeks, gaining customer trust and generating 4 qualified leads in Q2.
+  \item Built and deployed a React and Node.js web app on Azure in 2 weeks, enabling 15+ businesses to self-evaluate AI performance.
+  \item Reduced checkout completion times by 2x by developing an AI diagnostic framework that optimized customer touchpoint workflows.
+  \item Engineered features for a 7M+ user mobile rehabilitation app, iterating with 12+ clinicians and 50+ beta users across two sprints.
+  \item Achieved SUS score of 82 by developing and testing a cross-platform mobile app validated through structured user sessions.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{Software Engineer}, University at Buffalo, Buffalo, NY \hfill \textbf{Aug 2025 -- Dec 2025}
+\vspace{1pt}
+\textbf{Associate Software Engineer}, PwC, Bangalore, India \hfill \textbf{Jan 2024 -- Aug 2024}
 \begin{itemize}[leftmargin=0.2in, itemsep=-2pt, topsep=2pt]
-  \item Defined the AI feature roadmap for a mobile rehabilitation app targeting the 7+ million-user US market.
-  \item Collaborated with 12+ clinicians and $\sim$50 beta users, iterating on features based on feedback to improve usability and clinical relevance.
-  \item Led end-to-end product development, achieving a System Usability Scale score of 82, reflecting strong user experience quality.
-\end{itemize}
-
-\vspace{4pt}
-\textbf{Associate Product Manager}, PwC, Bangalore, India \hfill \textbf{Jan 2024 -- Aug 2024}
-\begin{itemize}[leftmargin=0.2in, itemsep=-2pt, topsep=2pt]
-  \item Optimized cross-platform payment flows by leading Voice of Customer sessions, reducing user journey friction and improving payment completions by 30\%.
-  \item Translated stakeholder interviews and operational data into user stories, achieving 90\% on-time delivery across agile sprint cycles.
-  \item Partnered with cross-functional teams to ship payment flow enhancements at scale, supporting millions of transactions across the platform.
+  \item Improved payment completions by 30\% by optimizing cross-platform payment flows based on user journey friction analysis.
+  \item Achieved 90\% on-time delivery by translating 50+ user stories from stakeholder interviews into agile sprint backlogs.
+  \item Shipped payment flow enhancements supporting millions of transactions by collaborating with engineering, design, and compliance.
 \end{itemize}
 
 % ---------- PROJECTS ----------
 \section{Projects}
 
-\noindent\textbf{Course Chat} -- Built a university course chat tool where students ask questions by course code to understand what skills they will learn and how those connect to their chosen career path.
+\noindent\textbf{Course Chat} -- AI tool letting students query course syllabi by code to see skills gained and career relevance.
 \begin{itemize}[leftmargin=0.2in, itemsep=-2pt, topsep=2pt]
-  \item Reduced document processing time from 900ms to 100ms by building a Java Spring Boot indexing service, making 200-page syllabi searchable in under 45 seconds.
-  \item Improved processing speed 9x by building a C++ performance module integrated with Python across a 500-page document corpus.
-  \item Delivered sub-2-second AI search results by designing a Python FastAPI service with retrieval and reranking across a 10,000-chunk index.
-  \item Automated testing to 80\% code coverage by implementing a GitHub Actions CI/CD pipeline with unit and integration tests, validating every change before deployment.
+  \item Cut document processing from 900ms to 100ms by building a Java Spring Boot indexing service for 200-page syllabi.
+  \item Improved processing speed 9x by building a C++ performance module integrated with Python across a 500-page corpus.
+  \item Delivered sub-2-second AI search by designing a Python FastAPI service with retrieval and reranking over 10,000 chunks.
+  \item Reached 80\% code coverage by implementing a GitHub Actions CI/CD pipeline with unit and integration tests.
 \end{itemize}
 
-\vspace{4pt}
-\noindent\textbf{JDScanner} -- Built a tool that scores how well a resume matches a job description, showing hiring managers and candidates exactly which skills match and which are missing.
+\vspace{1pt}
+\noindent\textbf{JDScanner} -- Tool that scores resume-to-job-description match, surfacing skill gaps for candidates and hiring managers.
 \begin{itemize}[leftmargin=0.2in, itemsep=-2pt, topsep=2pt]
-  \item Achieved 85\% scoring accuracy by developing a Java Spring Boot API with semantic matching and rule-based analysis, validated against 100 human-rated pairs.
-  \item Improved scoring speed to under 5ms by building a C++ keyword engine integrated with Node.js, supporting 200 concurrent users without degradation.
-  \item Scaled usage quotas to under 8ms latency by designing a PostgreSQL and Redis storage layer, tested across 500 concurrent users.
-  \item Eliminated duplicate processing across 100+ job runs by implementing an idempotent async pipeline, supported by 82\% code coverage through a GitHub Actions CI/CD pipeline.
+  \item Achieved 85\% scoring accuracy by building a Java Spring Boot API with semantic matching validated against 100 human-rated pairs.
+  \item Reduced scoring latency to under 5ms by building a C++ keyword engine integrated with Node.js for 200 concurrent users.
+  \item Scaled to under 8ms latency by designing a PostgreSQL and Redis storage layer tested across 500 concurrent users.
+  \item Eliminated duplicate processing across 100+ runs by implementing an idempotent async pipeline with 82\% CI/CD coverage.
 \end{itemize}
 
 % ---------- TECHNICAL SKILLS ----------
@@ -105,8 +98,8 @@ impact on performance, reliability, and user experience.
 \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt]
   \small\item \textbf{Languages}: Python, Java, C++, JavaScript, TypeScript, SQL
   \item \textbf{Core}: Data Structures, Algorithms, System Design, REST APIs, Microservices
-  \item \textbf{Frontend}: React, HTML, CSS
-  \item \textbf{Backend}: Node.js, FastAPI, Spring Boot
+  \item \textbf{Frontend}: React.js, HTML, CSS
+  \item \textbf{Backend}: Java, Node.js, FastAPI, Spring Boot
   \item \textbf{Databases}: PostgreSQL, MySQL, MongoDB, Redis
   \item \textbf{Cloud \& DevOps}: AWS, Azure, Docker
 \end{itemize}
